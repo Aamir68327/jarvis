@@ -1,4 +1,4 @@
-# JARVIS Ã¢â‚¬â€ Windows AI Assistant
+# JARVIS Windows AI Assistant
 
 > A production-grade, multimodal AI operating system layer for Windows 11.
 
