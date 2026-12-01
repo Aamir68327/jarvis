@@ -1,0 +1,50 @@
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Google OAuth credentials and tokens
+config/*credentials*.json
+config/*token*.json
+
+# Python bytecode, virtual environments, and tooling caches
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Runtime data, databases, logs, and downloaded models
+data/*.db
+data/*.sqlite
+data/*.sqlite3
+data/audit/
+data/cache/
+data/models/
+*.log
+
+# Browser and test artifacts
+playwright-report/
+test-results/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db

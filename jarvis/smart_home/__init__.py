@@ -1,0 +1,1 @@
+"""JARVIS — Smart home package."""
